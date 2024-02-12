@@ -1,5 +1,3 @@
-# Welcome
-
 Welcome to the documentation for SH, a domain-independent system for hierarchical planning, specifically state-based Hierarchical Task Network (HTN) planning. This documentation provides guidelines on setting up and utilizing SH in both developer and integration modes. For an in-depth understanding of the foundations, concepts, and algorithms of SH, we recommend checking the following literature:
 
 - Georgievski, I., Palghadmal, A. V., Alnazer, E., and Aiello, M. "SH: A Service-Oriented System for HTN Planning in Real-World Domains." *SoftwareX* (under review), 2023.
