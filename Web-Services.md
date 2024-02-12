@@ -26,7 +26,7 @@ The SH planning system offers a variety of APIs, accessible through the base URL
    - **Description:** Generate a plan for a provided problem instance. The corresponding domain model must exist in the SH's repository.
 
 6. **Plan with Domain Model and Problem Instance Names**
-   - **Route:** `planner/<domainName>/<problemName>`
+   - **Route:** `plan-generation/<domainName>/<problemName>`
    - **Type:** GET
    - **Description:** Generate a plan if such exists. The domain model name and problem instance name must be part of the route and match the names of the files representing them.
 
