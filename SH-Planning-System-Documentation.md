@@ -7,7 +7,7 @@ Welcome to the documentation for SH, a domain-independent system for hierarchica
 - Georgievski, I. "Coordinating services embedded everywhere via hierarchical planning." Ph.D. Thesis, University of Groningen, October 2015.
 - Georgievski, I. "Hierarchical planning definition language." Technical Report JBI 2013-12-3, University of Groningen, 2013.
 
-## Contents
+# Contents
 
 1. [Setting up the SH Planning System](setting-up)
 
