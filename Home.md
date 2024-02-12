@@ -9,7 +9,7 @@ Welcome to the documentation for SH, a domain-independent system for hierarchica
 
 1. [Setting up the SH Planning System](Setting-Up-the-SH-Planning-System)
 
-2. [Basic Usage of the System](basic-usage)
+2. [Basic Usage of the System](Basic-Usage-of-the-System)
 
 3. [Web Services](web-services)
 
