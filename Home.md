@@ -11,6 +11,6 @@ Welcome to the documentation for SH, a domain-independent system for hierarchica
 
 2. [Basic Usage of the System](Basic-Usage-of-the-System)
 
-3. [Web Services](web-services)
+3. [Web Services](Web-Services)
 
-4. [Code Organisation](code-organisation)
+4. [Code Organisation](Code-Organisation)
