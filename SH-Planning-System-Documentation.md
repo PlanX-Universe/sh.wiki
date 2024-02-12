@@ -9,9 +9,7 @@ Welcome to the documentation for SH, a domain-independent system for hierarchica
 
 ## Contents
 
-This documentation is organized into several sections, each dedicated to a specific aspect of the SH Planning System. Below is an outline of the main sections, each of which is detailed on its own page within this wiki:
-
-1. [Setting up SH Planning System](setting-up)
+1. [Setting up the SH Planning System](setting-up)
 
 2. [Basic Usage of the System](basic-usage)
 
