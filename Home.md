@@ -16,3 +16,5 @@ Welcome to the documentation for SH, a domain-independent system for hierarchica
 4. [Web Services](Web-Services)
 
 5. [Code Organisation](Code-Organisation)
+
+6. [HPDL](HPDL)
